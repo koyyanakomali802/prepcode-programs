@@ -1,1 +1,2 @@
-"hi".center(6)
+s = "hi".center(6)
+print(s)

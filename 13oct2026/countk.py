@@ -1,1 +1,2 @@
-"banana".count("a")
+s = "banana".count("a")
+print(s)

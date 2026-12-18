@@ -1,1 +1,2 @@
-"hello".casefold()
+s = "hello".casefold()
+print(s)
